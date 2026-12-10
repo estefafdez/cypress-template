@@ -11,7 +11,8 @@
     "test:edge": "ELECTRON_EXTRA_LAUNCH_ARGS=--remote-debugging-port=9222 cypress run --env configFile=qa --browser edge --headless",
     "compile": "tsc -p tsconfig.json",
     "format": "prettier --config .prettierrc --write '**/*.ts'",
-    "lint": "eslint --config .eslintrc --fix '**/*.ts'"
+    "lint": "eslint --config .eslintrc --fix '**/*.ts'",
+    "format:oxfmt": "oxfmt --check \"**/*.ts\""
   },
   "repository": {
     "type": "git",
@@ -40,6 +41,7 @@
     "eslint": "^10.16.0",
     "fs-extra": "^11.4.1",
     "mocha": "^12.0.3",
+    "oxfmt": "0.82.0",
     "typescript": "^5.9.3"
   },
   "dependencies": {
