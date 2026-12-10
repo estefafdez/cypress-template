@@ -12,7 +12,8 @@
     "compile": "tsc -p tsconfig.json",
     "format": "prettier --config .prettierrc --write '**/*.ts'",
     "lint": "eslint --config .eslintrc --fix '**/*.ts'",
-    "format:oxfmt": "oxfmt --check \"**/*.ts\""
+    "format:oxfmt": "oxfmt --check \"**/*.ts\"",
+    "lint:oxlint": "oxlint --disable-nested-config cypress cypress.config.ts"
   },
   "repository": {
     "type": "git",
@@ -42,6 +43,7 @@
     "fs-extra": "^11.4.1",
     "mocha": "^12.0.3",
     "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
     "typescript": "^5.9.3"
   },
   "dependencies": {
